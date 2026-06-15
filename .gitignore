@@ -8,3 +8,4 @@ build/
 *.tsbuildinfo
 client/vite.config.js
 client/vite.config.d.ts
+mobile/screen_check*.png
